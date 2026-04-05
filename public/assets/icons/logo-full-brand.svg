@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 100" width="350" height="100">
+  <circle cx="45" cy="45" r="40" fill="#FCE2E2" />
+  
+  <circle cx="75" cy="65" r="25" fill="#F47276" />
+  
+  <text x="115" y="62" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="500" fill="#F47276">Turbo Drive</text>
+</svg>
